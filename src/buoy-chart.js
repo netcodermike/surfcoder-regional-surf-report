@@ -1,6 +1,6 @@
 import { height } from './core.js?v=20261117-tides-wind';
 import { appendMarkerCheckbox, createChartArrows, createDirectionIcon, hasDirection } from './chart-markers.js?v=20261123-observed-daylight';
-import { dayRangeControl, formatDayRange } from './chart-ranges.js?v=20261123-chart-ranges';
+import { dayRangeControl, formatDayRange } from './chart-ranges.js?v=20261225-ranges';
 import { daylightIntervals } from './daylight.js?v=20261123-observed-daylight';
 
 const HOUR = 3600000;

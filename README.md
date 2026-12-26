@@ -64,3 +64,7 @@ The site ships with a station catalog containing IDs, names, and coordinates. Re
     python scripts/update-buoy-catalog.py
 
 The script joins NOAA’s Active Station List with its latest observations and keeps moored buoys reporting wave height. Updating it changes the nearby station choices. The report loads new readings from NOAA independently of catalog updates. It uses NOAA’s browser JSONP endpoint in a sandboxed frame, while the page renders the readings itself. When publishing at surfingcoder.com, copy the updated catalog to the site’s surf report directory.
+
+## Chart ranges
+
+Choose any whole number of days from one to seven independently for forecast and observed waves. When a forecast expires, the chart stops showing old readings until fresh data arrives.

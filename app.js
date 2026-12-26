@@ -1,6 +1,6 @@
-import { setupBuoyView } from './src/buoys.js?v=20261123-popup-bearings';
-import { weekly } from './weekly.js?v=20261127-period-control';
-import { MAX_RANGE_DAYS } from './src/chart-ranges.js?v=20261123-chart-ranges';
+import { setupBuoyView } from './src/buoys.js?v=20261225-ranges';
+import { weekly } from './weekly.js?v=20261225-ranges';
+import { MAX_RANGE_DAYS } from './src/chart-ranges.js?v=20261225-ranges';
 import { $, field, select, button, on, download } from './ui.js';
 import * as core from './src/core.js?v=20261117-rain-chance';
 import { loadTides } from './src/tides.js';

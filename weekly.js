@@ -1,7 +1,7 @@
 import { rainColor, seriesLegend, temperatureColor, tideColor, tideWindPanel, weatherPanel, windColor } from './forecast-panels.js?v=20261123-observed-daylight';
 import { compass } from './src/core.js?v=20261117-rain-chance';
 import { appendMarkerCheckbox, createChartArrows, createDirectionIcon, DIRECTION_INTERVAL_SECONDS, hasDirection } from './src/chart-markers.js?v=20261123-observed-daylight';
-import { dayRangeControl, forecastWindow } from './src/chart-ranges.js?v=20261123-chart-ranges';
+import { dayRangeControl, forecastWindow } from './src/chart-ranges.js?v=20261225-ranges';
 
 const components = [
  ['wave', 'Combined sea', 'var(--surf-combined-sea, #79bfff)', 'period', 'direction'],
@@ -59,7 +59,7 @@ function weatherIcon(kind, value) {
 
 export function weekly(forecastRows,options){
  const {zone,units,tide,daylight,location,days,onRangeChange}=options;
- const duration = { 1:'One-day', 2:'Two-day', 3:'Three-day', 7:'Seven-day' }[days];
+ const duration = { 1:'One-day', 2:'Two-day', 3:'Three-day', 4:'Four-day', 5:'Five-day', 6:'Six-day', 7:'Seven-day' }[days];
  const root = document.getElementById('weekly');
  const active = document.activeElement;
  const focusId = root.contains(active) ? active.id : '';

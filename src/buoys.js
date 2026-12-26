@@ -1,6 +1,6 @@
 import { compass, distanceKm, height } from './core.js?v=20261117-tides-wind';
-import { drawBuoyChart } from './buoy-chart.js?v=20261123-popup-bearings';
-import { DAY_SECONDS, MAX_RANGE_DAYS, formatDayRange } from './chart-ranges.js?v=20261123-chart-ranges';
+import { drawBuoyChart } from './buoy-chart.js?v=20261225-ranges';
+import { DAY_SECONDS, MAX_RANGE_DAYS, formatDayRange } from './chart-ranges.js?v=20261225-ranges';
 
 const HOUR = 3600000;
 const HISTORY_HOURS = MAX_RANGE_DAYS * 24 + 12;
